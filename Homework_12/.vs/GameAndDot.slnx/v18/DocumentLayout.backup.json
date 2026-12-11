@@ -1,12 +1,54 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\user\\Documents\\GitHub\\flogger\\Homework_12\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2031AF6-EC7C-44A2-97E9-02CE93469068}|GameAndDot.Server.UnitTests\\GameAndDot.Server.UnitTests.csproj|c:\\users\\user\\documents\\github\\flogger\\homework_12\\gameanddot.server.unittests\\gamestatetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2031AF6-EC7C-44A2-97E9-02CE93469068}|GameAndDot.Server.UnitTests\\GameAndDot.Server.UnitTests.csproj|solutionrelative:gameanddot.server.unittests\\gamestatetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|c:\\users\\user\\documents\\github\\flogger\\homework_12\\gameanddot.server\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43CC34F-89F4-6C70-02F3-8138C99C6CC5}|GameAndDot.Server\\GameAndDot.Server.csproj|solutionrelative:gameanddot.server\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\flogger\\Homework_12\\GameAndDot.Server\\GameState.cs",
+              "RelativeDocumentMoniker": "GameAndDot.Server\\GameState.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\flogger\\Homework_12\\GameAndDot.Server\\GameState.cs",
+              "RelativeToolTip": "GameAndDot.Server\\GameState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:21:18.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameStateTests.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\GitHub\\flogger\\Homework_12\\GameAndDot.Server.UnitTests\\GameStateTests.cs",
+              "RelativeDocumentMoniker": "GameAndDot.Server.UnitTests\\GameStateTests.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\GitHub\\flogger\\Homework_12\\GameAndDot.Server.UnitTests\\GameStateTests.cs",
+              "RelativeToolTip": "GameAndDot.Server.UnitTests\\GameStateTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:12:05.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
